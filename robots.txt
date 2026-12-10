@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afshinbigboy.github.io/sitemap.xml
